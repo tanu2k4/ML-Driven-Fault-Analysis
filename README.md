@@ -62,9 +62,3 @@ This project presents an automated fault diagnosis system for reciprocating-type
 - Add online learning or adaptive models.  
 - Optimize for real-time deployment on embedded systems.  
 
----
-
-## Acknowledgment / Reference
-
-> BHUP. *Intelligent Condition-Based Monitoring Using Acoustic Signals for Air Compressors*.
-
